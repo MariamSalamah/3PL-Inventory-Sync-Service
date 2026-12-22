@@ -38,7 +38,7 @@ Give a shop accurate stock information and prevent it from selling items it does
 
 ## Domain
 
-_Describe Product, Stock, Reservation and StockUpdate in your own words._
+_Describe Product, Stock, Reservation and StockUpdate in my own words._
 
 ## Actors
 
@@ -58,24 +58,24 @@ flowchart LR
 
 ### Database Model
 
-_Add a Mermaid erDiagram. Which field stops an update being applied twice?_
+_I will add a Mermaid ERDiagram. Which field stops an update being applied twice?_
 
 ### Flowchart
 
-_Draw how a reservation works. What happens when stock is too low?_
+_I will draw how a reservation works. What happens when stock is too low?_
 
 ### Sequence Diagram
 
-_Draw a warehouse update from sender to database, including a duplicate._
+_I will draw a warehouse update from sender to database, including a duplicate._
 
 ### Pseudocode
 
-_Write the reservation and update rules before coding them._
+_I will write the reservation and update rules before coding them._
 
 ## How to Run
 
-_Add steps once the app runs._
+_I will add steps once the app runs._
 
 ## Conclusion
 
-_Write this when you finish: What works? What was hardest? What would you improve?_
+_I will write this when I finish: What works? What was hardest? What would I improve?_
